@@ -1,0 +1,12 @@
+# ============================================
+# Файл: Настройки.log
+# ============================================
+
+BOT_TOKEN = 8740037880:AAGLm6Ql7S8DRE0sXNSnapHb9J50xDNPulU
+GROUP_ID = -1004403586221
+GROUP_ANKETA = -1004451150141
+GROUP_TECH = -1004312985981
+GROUP_REPORT = -1003704345443
+BOT_NAME = FTBot24
+ANSWER_USER = да
+NORM_MSGS = 250
